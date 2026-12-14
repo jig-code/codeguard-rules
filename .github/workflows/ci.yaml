@@ -7,7 +7,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 env:
-  CODEGUARD_REF: 9efbac682d924e37feba72f1e162349e0cdeff82
+  CODEGUARD_REF: 9a8fc60e964a5c0df990016135b415626ce7afcd
 jobs:
   test:
     runs-on: ubuntu-latest
