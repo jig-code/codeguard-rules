@@ -2,3 +2,4 @@ name: codeguard
 rulesets: [general, python]
 ast-grep: ">=0.45"
 codeguard: ">=0.9"
+# CI check: does the Bedrock eval pass with the old codeguard pin?
